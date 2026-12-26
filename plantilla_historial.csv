@@ -1,0 +1,3 @@
+fecha,simbolo,direccion,estrategia,entrada,salida,cantidad,stop,comisiones
+2026-11-03,AAPL,long,ruptura_rango,225.40,227.10,20,224.50,1.00
+2026-11-03,TSLA,short,reversion,251.00,253.20,10,252.50,1.00
